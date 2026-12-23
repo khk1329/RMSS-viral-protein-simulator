@@ -1,0 +1,17 @@
+# Packages required by the mutation simulator.
+# Install:  python -m pip install -r requirements.txt
+# (ASCII only -- pip reads this file with the system codepage on Windows.)
+
+# --- simulator (main.py / simulation_GUI.py / simulation_core.py) ---
+PySide6
+biopython
+matplotlib
+parasail
+openpyxl
+
+# --- phylogeny plotting scripts (MST_3D_*anchorfix.py / MST-NJ_*.py) ---
+pandas
+numpy
+networkx
+scikit-learn
+adjustText
